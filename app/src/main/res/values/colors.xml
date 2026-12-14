@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium palette: deep midnight surfaces with violet + cyan accents. -->
+    <color name="premium_bg">#0A0E1A</color>
+    <color name="premium_surface">#111729</color>
+    <color name="premium_surface_variant">#1A2238</color>
+    <color name="premium_outline">#2A3454</color>
+    <color name="premium_accent">#8B7BFF</color>
+    <color name="premium_accent_secondary">#22D3EE</color>
+    <color name="premium_text">#EAF0FF</color>
+    <color name="premium_text_muted">#9AA6C7</color>
+
+    <color name="premium_light_bg">#F6F7FC</color>
+    <color name="premium_light_surface">#FFFFFF</color>
+    <color name="premium_light_accent">#5B4BE0</color>
+    <color name="premium_light_text">#141A2E</color>
+    <color name="premium_light_selected">#E6E3FF</color>
+</resources>
